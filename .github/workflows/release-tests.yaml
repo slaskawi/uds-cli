@@ -42,7 +42,7 @@ jobs:
 
       - name: Save logs
         if: always()
-        uses: defenseunicorns/uds-common/.github/actions/save-logs@e3008473beab00b12a94f9fcc7340124338d5c08 # v0.13.1
+        uses: defenseunicorns/uds-common/.github/actions/save-logs@08ff77cc3a72808614fc935e20b529a409f1b9c4 # v1.7.1
         with:
           suffix: test-ghcr
 
@@ -91,6 +91,6 @@ jobs:
 
       - name: Save logs
         if: always()
-        uses: defenseunicorns/uds-common/.github/actions/save-logs@e3008473beab00b12a94f9fcc7340124338d5c08 # v0.13.1
+        uses: defenseunicorns/uds-common/.github/actions/save-logs@08ff77cc3a72808614fc935e20b529a409f1b9c4 # v1.7.1
         with:
           suffix: smoke-test-${{ matrix.type }}
